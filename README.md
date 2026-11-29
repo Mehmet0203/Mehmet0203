@@ -21,6 +21,7 @@ Bilgisayar mühendisliği okuyorum ve beni en çok heyecanlandıran şey öğren
 Bence en iyi fikirler ya bir kitabın sayfaları arasında ya da bir patikada pedal çevirirken geliyor.
 
 
+
 🤝 İletişim
 💼 LinkedIn: www.linkedin.com/in/-mre
 📧 E-posta: mr.mehmet.recep02@gmail.com
