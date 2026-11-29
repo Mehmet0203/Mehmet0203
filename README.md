@@ -1,4 +1,4 @@
-## Hi there 👋
+## Merhaba 👋
 
 Ben Mehmet. Düzce Üniversitesi Bilgisyar Mühendisliği 3. sınıf öğrencisiyim. 
 
