@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Ben Mehmet. Düzce Üniversitesi Bilgisyar Mühendisliği 3. sınıf öğrencisiyim. 
+
 <!--
 **Mehmet0203/Mehmet0203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
