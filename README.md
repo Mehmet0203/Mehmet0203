@@ -2,17 +2,20 @@
 
 Ben Mehmet. Düzce Üniversitesi Bilgisyar Mühendisliği 3. sınıf öğrencisiyim. 
 
-<!--
-**Mehmet0203/Mehmet0203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Hakkımda
 
-Here are some ideas to get you started:
+Bilgisayar mühendisliği okuyorum ve beni en çok heyecanlandıran şey öğrenmenin kendisi. Bir konuyu sadece öğrenmekle kalmayıp nasıl daha iyi öğrenebileceğimi de merak ediyorum. Bu yüzden her projeyi, hem bir ürün hem de bir öğrenme deneyi olarak görüyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Şu an odağım: makine öğrenmesi ve görüntü işleme
+🧪 Prompt engineering ile LLM'lerin sınırlarını keşfediyorum
+🔌 Gömülü sistemlere ve düşük seviyeli programlamaya ilgi duyuyorum
+🎯 Hedefim: veri bilimi ve makine öğrenmesi alanında çalışmak
+📫 Staj ve iş birliği tekliflerine açığım.
+
+
+
+🌄 Kod Dışında
+
+📖 Kitap okumak · 🚴 Bisiklet sürmek · 🥾 Doğada yürümek
+
+Bence en iyi fikirler ya bir kitabın sayfaları arasında ya da bir patikada pedal çevirirken geliyor.
